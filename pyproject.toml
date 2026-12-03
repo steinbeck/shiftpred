@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shiftpred"
+version = "1.2.0"
+description = "13C NMR chemical shift prediction from heavy-atom graphs, with per-atom uncertainty, for structure-search loops"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT (code); model weights: see LICENSES.md"}
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+rdkit = ["rdkit>=2023.9"]
+accurate = ["rdkit>=2023.9", "torch>=2.1"]
+train = ["rdkit>=2023.9", "torch>=2.1", "pandas", "pyarrow", "scipy", "scikit-learn"]
+dev = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/steinbeck/shiftpred"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+shiftpred = ["models/accurate/*.json", "models/accurate/*.spft", "models/accurate/*.pt", "models/accurate/*/model.pt",
+             "models/accurate/*/config.json", "models/fast/*.spft", "models/fast/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

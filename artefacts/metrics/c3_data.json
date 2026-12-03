@@ -1,0 +1,235 @@
+{
+ "n_records": 27843,
+ "n_atoms": 289861,
+ "sources": "nmrshiftdb2 measured assigned 13C (27,843 train / 3,232 valid spectra, 289,861 train carbons); NMRexp <= 2022 unassigned peak lists (249,783, aux loss, E-009)",
+ "predicted_records": 0,
+ "provenance_complete": true,
+ "distillation": "student additionally fitted to the 5-member ensemble's own outputs on unlabelled structures (training molecules, NMRexp <= 2022 molecules, 100,000 COCONUT structures); no external or calculated shift values anywhere",
+ "rate_offset": 0.03754527723599888,
+ "rate_swap": 0.05311368069100028,
+ "rate_wrong": 0.045451379214265814,
+ "rate_outlier": 0.08313597102256896,
+ "dft": {
+  "generated": "2026-11-18T15:05:17+00:00",
+  "n_records": 83,
+  "protocol": {
+   "software": "qm-nmr-calc master 62648a6 (Draco ~/nutmeg/code) building blocks; NWChem 7.2.2 conda-forge (env ~/nutmeg/envs/nutmeg-val); CREST 3.0.2 + xTB 6.7.1 conda-forge (env ~/nutmeg/envs/shiftpred-dft)",
+   "preset": "production (B3LYP); the 'draft' preset was withdrawn from qm-nmr-calc on 2026-09-05 (no 6-31G* NMR factors)",
+   "start_geometry": "qm_nmr_calc smiles_to_xyz: RDKit ETKDGv3 seed 0xF00D + UFF (undefined stereo -> one embedded isomer)",
+   "conformers": "CREST iMTD-GC, GFN2-xTB, ALPB(solvent), --ewin 6; conformers whose bond graph or stereo configuration differs from the input are discarded; the rest, in GFN2 energy order, are deduplicated greedily at heavy-atom RMSD 0.5 A (qm-nmr-calc's dedup threshold) and the 8 lowest go to DFT (qm-nmr-calc's target of 8). qm-nmr-calc's 1.5 A Butina representatives were not used: they collapsed whole CREST ensembles of these small molecules into one conformer. Retry uses CREST --quick.",
+   "dft_optimisation": "B3LYP/6-31G* (spherical), COSMO(solvent), maxiter 300 (qm-nmr-calc input_gen); conformers whose bond graph changes are dropped; >=50% of conformers must succeed",
+   "post_dft_filter": "3 kcal/mol (qm-nmr-calc default)",
+   "nmr": "GIAO B3LYP/6-311+G(2d,p) (spherical), COSMO(solvent), direct (qm-nmr-calc input_gen)",
+   "averaging": "Boltzmann weights from COSMO B3LYP/6-31G* electronic energies at 298.15 K",
+   "shifts": "delta = slope*sigma + intercept, B3LYP/6-311+G(2d,p)/13C/<solvent>; primary: DELTA50 v2.0.0 factors (qm-nmr-calc branch delta50-v2.0, derived with exactly this opt+NMR protocol); secondary: v1.2 factors shipped on master (verdict_with_v1_2_factors)",
+   "solvent_mapping": "null/CDCl3->chcl3, DMSO->dmso, CD3OD->methanol, D2O->water (COSMO and ALPB)",
+   "symmetry": "carbons in the same RDKit CanonicalRankAtoms(breakTies=False) class averaged (qm_nmr_calc.benchmark.reference_set.equivalence_groups)",
+   "atom_mapping": "NWChem input order = RDKit AddHs order of the given SMILES (heavy atoms first, same indices); element sequence checked on every structure; checked by hand on one molecule",
+   "deviations": "Br/Ge: 6-311G* in the NMR step (absent from NWChem's 6-311+G(2d,p) file); I: 6-311G* in both steps; Sn: DGauss DZVP in both steps; net charge written into the NWChem input (qm-nmr-calc has no charge keyword); NMR not repeated inside the optimisation step (qm-nmr-calc ensemble mode computes it twice with identical results); retry = rerun of the failed step with 300 SCF iterations and damping, optimisation continued from its last geometry",
+   "dp4": "original DP4 (Smith & Goodman 2010, sigma 2.306, nu 11.38) from qm_nmr_calc.benchmark.validation_stats with per-candidate linear rescaling; qm-nmr-calc has no DP4+ parameters for this level of theory",
+   "verdict_rules": "as specified by the caller (tolerances in ppm); random_unflagged: data_wrong if offset-removed MAE >= 3 else data_ok"
+  },
+  "per_reason": {
+   "offset": {
+    "n": 15,
+    "counts": {
+     "data_wrong": 9,
+     "model_wrong": 2,
+     "undecided": 3,
+     "failed": 1
+    },
+    "supplementary_offset_d_over_flag_lt_0.5": 10,
+    "supplementary_note": "records where DFT reproduces less than half of the flagged offset (the agreed rule still counts |d|>=0.7 with the flag's sign as data_wrong)",
+    "counts_with_v1_2_factors": {
+     "data_wrong": 9,
+     "model_wrong": 1,
+     "undecided": 4
+    },
+    "counts_without_caveated_records": {
+     "data_wrong": 7,
+     "model_wrong": 1,
+     "undecided": 1
+    },
+    "median_mae_exp_dft_offset_removed": 2.845,
+    "median_mae_dft_model": 6.445,
+    "median_mae_exp_model": 5.644
+   },
+   "swap": {
+    "n": 8,
+    "counts": {
+     "data_wrong": 3,
+     "model_wrong": 0,
+     "undecided": 0,
+     "failed": 5
+    },
+    "counts_with_v1_2_factors": {
+     "data_wrong": 3
+    },
+    "counts_without_caveated_records": {
+     "data_wrong": 3,
+     "model_wrong": 0,
+     "undecided": 0
+    },
+    "median_mae_exp_dft_offset_removed": 38.374,
+    "median_mae_dft_model": 2.238,
+    "median_mae_exp_model": 36.881
+   },
+   "wrong": {
+    "n": 15,
+    "counts": {
+     "data_wrong": 15,
+     "model_wrong": 0,
+     "undecided": 0,
+     "failed": 0
+    },
+    "counts_with_v1_2_factors": {
+     "data_wrong": 15
+    },
+    "counts_without_caveated_records": {
+     "data_wrong": 8,
+     "model_wrong": 0,
+     "undecided": 0
+    },
+    "median_mae_exp_dft_offset_removed": 57.571,
+    "median_mae_dft_model": 2.124,
+    "median_mae_exp_model": 59.381
+   },
+   "outlier": {
+    "n": 15,
+    "counts": {
+     "data_wrong": 7,
+     "model_wrong": 5,
+     "undecided": 2,
+     "failed": 1
+    },
+    "counts_with_v1_2_factors": {
+     "data_wrong": 7,
+     "model_wrong": 5,
+     "undecided": 2
+    },
+    "counts_without_caveated_records": {
+     "data_wrong": 4,
+     "model_wrong": 5,
+     "undecided": 2
+    },
+    "median_mae_exp_dft_offset_removed": 2.578,
+    "median_mae_dft_model": 5.292,
+    "median_mae_exp_model": 4.998
+   },
+   "random_unflagged": {
+    "n": 30,
+    "counts": {
+     "data_wrong": 5,
+     "model_wrong": 0,
+     "undecided": 0,
+     "failed": 2,
+     "data_ok": 23
+    },
+    "counts_with_v1_2_factors": {
+     "data_ok": 23,
+     "data_wrong": 5
+    },
+    "counts_without_caveated_records": {
+     "data_wrong": 1,
+     "model_wrong": 0,
+     "undecided": 0,
+     "data_ok": 20
+    },
+    "median_mae_exp_dft_offset_removed": 2.101,
+    "median_mae_dft_model": 2.593,
+    "median_mae_exp_model": 1.062
+   }
+  },
+  "overall": {
+   "disputed_evaluated": 46,
+   "disputed_failed": 7,
+   "disputed_data_wrong": 34,
+   "disputed_model_wrong": 7,
+   "disputed_undecided": 5,
+   "disputed_data_wrong_rate": 0.739,
+   "disputed_data_wrong_rate_ci95": [
+    0.597,
+    0.844
+   ],
+   "disputed_model_wrong_rate": 0.152,
+   "random_evaluated": 28,
+   "random_failed": 2,
+   "random_data_wrong": 5,
+   "random_data_wrong_rate": 0.179,
+   "random_data_wrong_rate_ci95": [
+    0.079,
+    0.356
+   ],
+   "median_mae_exp_dft_all": 3.681,
+   "median_mae_dft_model_all": 3.257,
+   "median_mae_exp_dft_random": 2.553,
+   "median_mae_exp_model_random": 1.062,
+   "median_mae_dft_model_random": 2.593
+  }
+ },
+ "dft_arbitrated": 74,
+ "dft_records_sent": 83,
+ "dft_failed": 9,
+ "dft_data_wrong": 34,
+ "dft_disputed_evaluated": 46,
+ "dft_data_wrong_rate": 0.739,
+ "dft_data_wrong_rate_ci": [
+  0.597,
+  0.844
+ ],
+ "dft_model_wrong": 7,
+ "dft_undecided": 5,
+ "dft_random_evaluated": 28,
+ "dft_random_data_wrong": 5,
+ "dft_random_data_wrong_rate": 0.179,
+ "dft_random_data_wrong_rate_ci": [
+  0.079,
+  0.356
+ ],
+ "dft_accuracy": {
+  "median_mae_exp_vs_dft_random": 2.553,
+  "median_mae_exp_vs_model_random": 1.062
+ },
+ "dft_per_reason": {
+  "offset": {
+   "data_wrong": 9,
+   "model_wrong": 2,
+   "undecided": 3,
+   "failed": 1
+  },
+  "swap": {
+   "data_wrong": 3,
+   "model_wrong": 0,
+   "undecided": 0,
+   "failed": 5
+  },
+  "wrong": {
+   "data_wrong": 15,
+   "model_wrong": 0,
+   "undecided": 0,
+   "failed": 0
+  },
+  "outlier": {
+   "data_wrong": 7,
+   "model_wrong": 5,
+   "undecided": 2,
+   "failed": 1
+  },
+  "random_unflagged": {
+   "data_wrong": 5,
+   "model_wrong": 0,
+   "undecided": 0,
+   "failed": 2,
+   "data_ok": 23
+  }
+ },
+ "dft_generated": "2026-11-18T15:05:17+00:00",
+ "dft_status": {
+  "sent": 83,
+  "completed": 74,
+  "failed": 9,
+  "unfinished": 0,
+  "failed_reasons": "no CREST conformer passed topology/stereo checks; < 50 % of DFT optimisations converged; strained structure could not be embedded; CREST conformer search aborted twice (exit code 2)",
+  "unfinished_note": "all 83 records finished on Draco by 2026-11-17; final summary collected 2026-11-18 16:05 UTC"
+ }
+}

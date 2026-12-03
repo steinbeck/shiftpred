@@ -1,0 +1,15 @@
+{
+ "ms_per_structure_13_32C": 0.904,
+ "machine": "vitus i9-9880H 2.3 GHz, one core, otherwise idle (four runs 0.79-0.90 ms); ponder and Sheldon were fully loaded by other projects at the time (2.1 and 1.2-2.0 ms)",
+ "ms_incremental": 0.747,
+ "byte_identical": true,
+ "platforms": "Linux x86_64 (Python 3.12.16, RDKit 2026.09.2, numpy 2.5.4) and macOS x86_64 (Python 3.12.14, RDKit 2025.09.3, numpy 1.26.4), repeated runs; output sha256 6e02558f",
+ "incremental_equals_full": true,
+ "incremental_detail": "raise 443/443, lower 488/488, rewire 500/500; fused-ring regression tests",
+ "top1_fast": 0.9522,
+ "top1_accurate": 0.9556,
+ "top1_gap_points_4b": 0.3,
+ "derived_from_accurate": true,
+ "table": "v2 (smallest ring size in the keys): 1,487,313 entries, 31 MB",
+ "top1_note": "4b all 293 cases"
+}

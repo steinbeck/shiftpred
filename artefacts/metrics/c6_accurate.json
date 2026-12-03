@@ -1,0 +1,210 @@
+{
+ "comparisons": [
+  {
+   "name": "gold MAE vs hose:hose_final_v1",
+   "diff": -1.0750853247447008,
+   "ci": [
+    -1.1903972503803852,
+    -0.9623406032337877
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "gold P95 vs hose:hose_final_v1",
+   "diff": -4.026892725830076,
+   "ci": [
+    -4.472610728770095,
+    -3.4327068036651824
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "gold worst carbon vs hose:hose_final_v1",
+   "diff": -3.7224711308182457,
+   "ci": [
+    -4.204097963465161,
+    -3.2348133370385734
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "gold MAE vs file:jk19",
+   "diff": -0.32032714212108937,
+   "ci": [
+    -0.3620583039291463,
+    -0.2784055803369361
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "gold P95 vs file:jk19",
+   "diff": -0.8470707794189485,
+   "ci": [
+    -1.156388953971875,
+    -0.4515746867370612
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "gold worst carbon vs file:jk19",
+   "diff": -0.7107220059658621,
+   "ci": [
+    -0.8795815897535776,
+    -0.5457818612200148
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "4a top-1 vs hose:hose_final_v1 (n=82)",
+   "diff": 0.12195121951219512,
+   "ci": [
+    0.012195121951219513,
+    0.23170731707317074
+   ],
+   "better_is": "higher"
+  },
+  {
+   "name": "4a log-loss vs hose:hose_final_v1 (n=82)",
+   "diff": -0.2819926829268293,
+   "ci": [
+    -0.4167157317073172,
+    -0.1531256097560976
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "4b top-1 vs hose:hose_final_v1 (n=293)",
+   "diff": 0.06484641638225255,
+   "ci": [
+    0.027303754266211604,
+    0.10580204778156997
+   ],
+   "better_is": "higher"
+  },
+  {
+   "name": "4b log-loss vs hose:hose_final_v1 (n=293)",
+   "diff": -0.5228081911262799,
+   "ci": [
+    -0.6288456911262799,
+    -0.41826307167235494
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "4a+4b top-1 vs hose:hose_final_v1 (n=375)",
+   "diff": 0.07733333333333334,
+   "ci": [
+    0.03996666666666668,
+    0.11466666666666667
+   ],
+   "better_is": "higher"
+  },
+  {
+   "name": "4a+4b log-loss vs hose:hose_final_v1 (n=375)",
+   "diff": -0.47014986666666664,
+   "ci": [
+    -0.5576196266666666,
+    -0.38426669999999996
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "4a top-1 vs file:jk19 (n=82)",
+   "diff": -0.024390243902439025,
+   "ci": [
+    -0.10975609756097561,
+    0.054878048780487805
+   ],
+   "better_is": "higher"
+  },
+  {
+   "name": "4a log-loss vs file:jk19 (n=82)",
+   "diff": -0.014306097560975613,
+   "ci": [
+    -0.10622454268292683,
+    0.06881795731707317
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "4b top-1 vs file:jk19 (n=293)",
+   "diff": 0.006825938566552901,
+   "ci": [
+    -0.023890784982935155,
+    0.03754266211604096
+   ],
+   "better_is": "higher"
+  },
+  {
+   "name": "4b log-loss vs file:jk19 (n=293)",
+   "diff": -0.06458088737201365,
+   "ci": [
+    -0.10657289249146758,
+    -0.02177023890784979
+   ],
+   "better_is": "lower"
+  },
+  {
+   "name": "4a+4b top-1 vs file:jk19 (n=375)",
+   "diff": 0.0,
+   "ci": [
+    -0.029333333333333333,
+    0.029333333333333333
+   ],
+   "better_is": "higher"
+  },
+  {
+   "name": "4a+4b log-loss vs file:jk19 (n=375)",
+   "diff": -0.053587466666666674,
+   "ci": [
+    -0.09492981333333332,
+    -0.015617586666666653
+   ],
+   "better_is": "lower"
+  }
+ ],
+ "ms_per_structure": 8.29,
+ "no_3d": true,
+ "ailsa_not_worse": true,
+ "ailsa_summary": {
+  "n_lsd_sets": 142,
+  "top1_diff": 0.07042253521126761,
+  "top1_ci": [
+   0.014084507042253521,
+   0.1267605633802817
+  ],
+  "logloss_diff": -1.1037246478873237,
+  "logloss_ci": [
+   -1.3138025000000002,
+   -0.8963158802816903
+  ],
+  "gold_ailsa_mae_diff": -0.465080282593503,
+  "gold_ailsa_mae_ci": [
+   -0.6069337933097296,
+   -0.3379973691243826
+  ]
+ },
+ "sealed_within_retro_ci": true,
+ "jonas_split_mae": {
+  "plain": 1.227,
+  "aux": 1.149,
+  "note": "8x384 single-model recipe on a Jonas-style split; literature comparison only (L-001)"
+ },
+ "not_achievable": {
+  "comparisons": [
+   "4a top-1 vs file:jk19",
+   "4a log-loss vs file:jk19",
+   "4b top-1 vs file:jk19",
+   "4a+4b top-1 vs file:jk19"
+  ],
+  "approaches": [
+   "E-016 original referees (45 revisions, 176 candidate sets)",
+   "E-017 4b extended by 117 BMRB-Surge cases",
+   "E-018 4a extended by 37 literature revisions",
+   "E-018 larger accurate model (5 x 8x384 ensemble)",
+   "E-019 calibration-selected offset-robust scoring"
+  ],
+  "gap": "top-1 vs JK19: 4a -0.024 [-0.110, 0.055], 4b +0.007 [-0.024, 0.038], pooled 0.000 [-0.029, 0.029]; 4a log-loss -0.014 [-0.109, 0.067]",
+  "decision": "E-020"
+ }
+}

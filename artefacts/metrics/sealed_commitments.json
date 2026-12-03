@@ -1,0 +1,49 @@
+{
+ "created": "2026-11-09",
+ "note": "Sealed holdout lists (criterion 5). Records are never loaded before the final run.",
+ "jena_sealed_ids": {
+  "sha256": "344908f344bf1434d9c0ea234a6bc2691e28e0fb5ceacab8c82a9239e8848a2b",
+  "n": 40,
+  "path": "Sheldon:/mnt/raid_drive/chris/shiftprediction-private/data/jena/sealed_ids.txt",
+  "rule": "Jena compounds whose paper appeared from 2024-01-01 (not processed)"
+ },
+ "nmrexp_sealed_rows": {
+  "commitment_rows_plus_parquet_sha": "8f4e3b16583d82d311ad994017d01517f3011009f0a08ab40c3f852c3b08efa2",
+  "sha256": "20e1009a36a107da0f80e1d5256c67adf86641bfa5900a985dd0a47ff359e996",
+  "n_rows": 188508,
+  "n_dois": 7465,
+  "path": "ponder:~/shiftprediction-private/sealed/nmrexp_sealed_rows.txt",
+  "rule": "NMRexp 13C rows whose source DOI was published from 2024 (DOI pattern or Crossref)"
+ },
+ "nmrexp_undated_rows": {
+  "sha256": "4851539cbb0b913873bef6f8c5286cc40b5c1a0c9ab24d81753f6b4e06773dc1",
+  "n_rows": 13762,
+  "rule": "year unknown: excluded from all experiments"
+ },
+ "nsdb_undated_post2022": {
+  "sha256": "94f85c78c4d503dd3ac180d7b23ca03a5c7828e21b10217f59d4f127c5ea8ef8",
+  "n_records": 227,
+  "rule": "nmrshiftdb2 records deposited after the 2022-06 SQL dump (no date available): excluded from training and from the sealed set"
+ },
+ "predictions_committed_before_scoring": {
+  "committed_at": "2026-11-10T11:05:50+00:00",
+  "model": "student 6x256 (E-013), frozen files sha256",
+  "model_files": {
+   "model.pt": "421b0cd8bfc7bf66f63dc845c5f91f0e52449d23dc100c27a47ee91110ec59d7",
+   "config.json": "4af563d2ede257ec0b1aa37c16b566463d204365b390d8199f3e5cab4e843449",
+   "class_sigma.json": "ecb1175a3b69b296911686c40cf1dd1a57bef21ab8c23e625ea1fe1aa062ce10",
+   "conformal.json": "09ea02019efb5ef17a1b8b0623a751ef542ba35131789b40f7cc9afe32036445",
+   "support.spft": "2e112a721eed0ddf6afb967246acbb23c9d1c03eed54108c26bf429b9c7a6339"
+  },
+  "nmrexp": {
+   "file": "ponder ~/shiftprediction-private/sealed/run_s6x256/nmrexp_preds.jsonl",
+   "n_rows": 188491,
+   "sha256": "d57d005233b264edfe6108558b072eca7270cfc29085dbb9faec65eb894af024"
+  },
+  "jena": {
+   "file": "Sheldon .../shiftprediction-private/data/jena/sealed_preds_s6x256.jsonl",
+   "n_compounds": 40,
+   "sha256": "ae8ef6239e3c1881f1f2b51d095ca25954fd7713e5df813e0a6856a6eb0d18c6"
+  }
+ }
+}

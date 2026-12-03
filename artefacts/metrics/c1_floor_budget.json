@@ -1,0 +1,645 @@
+{
+ "floor_overall": 0.5944909608110363,
+ "floor_raw_unified": 0.0227,
+ "floor_raw_solvent": 0.0286,
+ "floor_by_class_solvent": {
+  "Acetone|olefinic": {
+   "n_atoms": 20,
+   "n_pairs": 3,
+   "replicate_mae": 0.18999999999999845,
+   "replicate_median": 0.10000000000000142,
+   "floor_mae": 0.13435028842544292,
+   "floor_mae_offset_free": 0.13435028842544292,
+   "frac_gt_1ppm": 0.0,
+   "p95_abs": 0.6999999999999901,
+   "median_abs_pair_offset": 0.0,
+   "floor_mae_assignment_free": 0.13435028842544292,
+   "p95_abs_assignment_free": 0.6999999999999901
+  },
+  "Acetone|sp3": {
+   "n_atoms": 47,
+   "n_pairs": 3,
+   "replicate_mae": 0.45319148936170145,
+   "replicate_median": 0.10000000000000142,
+   "floor_mae": 0.3204547753036902,
+   "floor_mae_offset_free": 0.3204547753036902,
+   "frac_gt_1ppm": 0.1702127659574468,
+   "p95_abs": 1.3999999999999986,
+   "median_abs_pair_offset": 0.0,
+   "floor_mae_assignment_free": 0.2813382299614557,
+   "p95_abs_assignment_free": 1.67
+  },
+  "CD3OD|aromatic": {
+   "n_atoms": 59,
+   "n_pairs": 6,
+   "replicate_mae": 0.9406779661016964,
+   "replicate_median": 0.700000000000017,
+   "floor_mae": 0.6651597687432788,
+   "floor_mae_offset_free": 0.39565620622561964,
+   "frac_gt_1ppm": 0.3559322033898305,
+   "p95_abs": 2.58499999999999,
+   "median_abs_pair_offset": 0.15100000000000335,
+   "floor_mae_assignment_free": 0.6650638898576937,
+   "p95_abs_assignment_free": 2.6074999999999955
+  },
+  "CD3OD|sp3": {
+   "n_atoms": 44,
+   "n_pairs": 8,
+   "replicate_mae": 1.2729545454545452,
+   "replicate_median": 0.0,
+   "floor_mae": 0.9001147912331481,
+   "floor_mae_offset_free": 0.8915893333372508,
+   "frac_gt_1ppm": 0.2727272727272727,
+   "p95_abs": 7.0,
+   "median_abs_pair_offset": 0.07074999999999676,
+   "floor_mae_assignment_free": 0.8583312087084884,
+   "p95_abs_assignment_free": 5.447500000000001
+  },
+  "CD3OD|sp3-X": {
+   "n_atoms": 30,
+   "n_pairs": 9,
+   "replicate_mae": 1.2290000000000003,
+   "replicate_median": 0.10000000000000142,
+   "floor_mae": 0.8690342340782671,
+   "floor_mae_offset_free": 0.6763122808658731,
+   "frac_gt_1ppm": 0.3,
+   "p95_abs": 5.314999999999993,
+   "median_abs_pair_offset": 0.09149999999999636,
+   "floor_mae_assignment_free": 0.8690342340782671,
+   "p95_abs_assignment_free": 5.404999999999991
+  },
+  "CDCl3|C=X": {
+   "n_atoms": 122,
+   "n_pairs": 106,
+   "replicate_mae": 0.9796721311475415,
+   "replicate_median": 0.2850000000000108,
+   "floor_mae": 0.6927328072739033,
+   "floor_mae_offset_free": 0.6556270891332785,
+   "frac_gt_1ppm": 0.2786885245901639,
+   "p95_abs": 2.9000000000000044,
+   "median_abs_pair_offset": 0.10000000000000142,
+   "floor_mae_assignment_free": 0.6843866288730126,
+   "p95_abs_assignment_free": 2.895000000000005
+  },
+  "CDCl3|aromatic": {
+   "n_atoms": 520,
+   "n_pairs": 99,
+   "replicate_mae": 0.4908826923076924,
+   "replicate_median": 0.15699999999999648,
+   "floor_mae": 0.34710648049787873,
+   "floor_mae_offset_free": 0.19699654968673974,
+   "frac_gt_1ppm": 0.12692307692307692,
+   "p95_abs": 2.573450000000007,
+   "median_abs_pair_offset": 0.08049999999999358,
+   "floor_mae_assignment_free": 0.2980033538274053,
+   "p95_abs_assignment_free": 2.448449999999991
+  },
+  "CDCl3|olefinic": {
+   "n_atoms": 200,
+   "n_pairs": 80,
+   "replicate_mae": 0.6622999999999993,
+   "replicate_median": 0.27600000000001046,
+   "floor_mae": 0.4683168211798499,
+   "floor_mae_offset_free": 0.42352514212558817,
+   "frac_gt_1ppm": 0.185,
+   "p95_abs": 3.203499999999988,
+   "median_abs_pair_offset": 0.10000000000000142,
+   "floor_mae_assignment_free": 0.4598315398056114,
+   "p95_abs_assignment_free": 3.0099999999999962
+  },
+  "CDCl3|sp3": {
+   "n_atoms": 899,
+   "n_pairs": 166,
+   "replicate_mae": 1.3772975528364848,
+   "replicate_median": 0.3000000000000007,
+   "floor_mae": 0.9738964393223156,
+   "floor_mae_offset_free": 0.9004941934559187,
+   "frac_gt_1ppm": 0.27697441601779754,
+   "p95_abs": 6.899999999999999,
+   "median_abs_pair_offset": 0.1479999999999997,
+   "floor_mae_assignment_free": 0.8551953127639323,
+   "p95_abs_assignment_free": 5.099999999999998
+  },
+  "CDCl3|sp3-X": {
+   "n_atoms": 430,
+   "n_pairs": 126,
+   "replicate_mae": 1.7798837209302325,
+   "replicate_median": 0.6999999999999993,
+   "floor_mae": 1.2585678487933118,
+   "floor_mae_offset_free": 1.084673024738604,
+   "frac_gt_1ppm": 0.4255813953488372,
+   "p95_abs": 6.554999999999993,
+   "median_abs_pair_offset": 0.11075000000000657,
+   "floor_mae_assignment_free": 1.1175115569872196,
+   "p95_abs_assignment_free": 6.115499999999987
+  },
+  "D2O|C=X": {
+   "n_atoms": 35,
+   "n_pairs": 30,
+   "replicate_mae": 1.6372000000000047,
+   "replicate_median": 1.5860000000000127,
+   "floor_mae": 1.1576752221586188,
+   "floor_mae_offset_free": 0.5425428301535504,
+   "frac_gt_1ppm": 0.5428571428571428,
+   "p95_abs": 3.369200000000006,
+   "median_abs_pair_offset": 0.5230000000000015,
+   "floor_mae_assignment_free": 1.0248603656008939,
+   "p95_abs_assignment_free": 3.0451000000000086
+  },
+  "D2O|sp3": {
+   "n_atoms": 45,
+   "n_pairs": 23,
+   "replicate_mae": 1.1737333333333333,
+   "replicate_median": 0.6000000000000014,
+   "floor_mae": 0.8299547993046903,
+   "floor_mae_offset_free": 0.31485893617834315,
+   "frac_gt_1ppm": 0.4888888888888889,
+   "p95_abs": 4.1656,
+   "median_abs_pair_offset": 0.05100000000000193,
+   "floor_mae_assignment_free": 0.7890997408361343,
+   "p95_abs_assignment_free": 3.779999999999997
+  },
+  "D2O|sp3-X": {
+   "n_atoms": 202,
+   "n_pairs": 65,
+   "replicate_mae": 1.642321782178218,
+   "replicate_median": 1.4110000000000014,
+   "floor_mae": 1.1612968690685939,
+   "floor_mae_offset_free": 0.55520834279037,
+   "frac_gt_1ppm": 0.5544554455445545,
+   "p95_abs": 4.554199999999997,
+   "median_abs_pair_offset": 0.8395000000000046,
+   "floor_mae_assignment_free": 1.141119822104439,
+   "p95_abs_assignment_free": 4.514999999999994
+  },
+  "DMSO|aromatic": {
+   "n_atoms": 59,
+   "n_pairs": 11,
+   "replicate_mae": 0.8615762711864421,
+   "replicate_median": 0.7000000000000028,
+   "floor_mae": 0.609226423865353,
+   "floor_mae_offset_free": 0.23449578441857669,
+   "frac_gt_1ppm": 0.4576271186440678,
+   "p95_abs": 1.8445999999999956,
+   "median_abs_pair_offset": 1.1140000000000043,
+   "floor_mae_assignment_free": 0.5715699915519945,
+   "p95_abs_assignment_free": 1.720900000000003
+  },
+  "DMSO|sp3": {
+   "n_atoms": 26,
+   "n_pairs": 4,
+   "replicate_mae": 1.8019230769230767,
+   "replicate_median": 1.0500000000000007,
+   "floor_mae": 1.2741520268688364,
+   "floor_mae_offset_free": 1.2319975841442545,
+   "frac_gt_1ppm": 0.5,
+   "p95_abs": 5.45,
+   "median_abs_pair_offset": 0.4999999999999929,
+   "floor_mae_assignment_free": 1.1327306706315272,
+   "p95_abs_assignment_free": 4.7250000000000005
+  }
+ },
+ "floor_raw_by_region": {
+  "unified": {
+   "sp3": 0.0208,
+   "sp3-X": 0.0213,
+   "aromatic/olefinic": 0.0274,
+   "C=X": 0.0266
+  },
+  "solvent": {
+   "sp3": 0.0221,
+   "sp3-X": 0.0276,
+   "aromatic/olefinic": 0.0418,
+   "C=X": 0.0391
+  }
+ },
+ "budget": {
+  "scale": "13C-solvent",
+  "n_atoms": 4078,
+  "total": 1.371773663560569,
+  "data_noise": 0.028623292512585018,
+  "referencing": 0.13325796959293745,
+  "unseen_environments": 0.23405392570621622,
+  "stereo_conformation": 0.08727361961745954,
+  "model": 0.8885648561313708,
+  "mae_after_offset_removal": 1.2385156939676316,
+  "by_hose_radius": {
+   "1": {
+    "n": 66,
+    "mae_offset_free": 2.875840909090908
+   },
+   "2": {
+    "n": 717,
+    "mae_offset_free": 2.0339177126917707
+   },
+   "3": {
+    "n": 1057,
+    "mae_offset_free": 1.337412488174078
+   },
+   "4": {
+    "n": 904,
+    "mae_offset_free": 1.0739706858407088
+   },
+   "5": {
+    "n": 1333,
+    "mae_offset_free": 0.7618259564891225
+   }
+  },
+  "share_low_support": 0.19225110348209906,
+  "share_sp3_near_stereocentre": 0.1662579695929377,
+  "mae_sp3_near_vs_far": [
+   1.2447153392330386,
+   0.7197864000000002
+  ]
+ },
+ "learning_curves": {
+  "sp3": {
+   "points": [
+    [
+     2852,
+     1.9345257990390643,
+     9574
+    ],
+    [
+     2901,
+     1.915293085439733,
+     9574
+    ],
+    [
+     7096,
+     1.6561284729475663,
+     9574
+    ],
+    [
+     7168,
+     1.66752893252559,
+     9574
+    ],
+    [
+     14192,
+     1.5081157301023607,
+     9574
+    ],
+    [
+     14227,
+     1.5101835178608731,
+     9574
+    ],
+    [
+     28532,
+     1.3684652182995611,
+     9574
+    ],
+    [
+     28532,
+     1.4017044077710465,
+     9574
+    ]
+   ],
+   "fit": {
+    "a": 13.951330003661552,
+    "b": 0.32852670953003743,
+    "asymptote_c": 0.9056464949516615,
+    "slope_at_nmax": -0.11374949445267585,
+    "verdict": "data-limited"
+   },
+   "empirical_last_slope": Infinity
+  },
+  "olefinic": {
+   "points": [
+    [
+     2852,
+     3.756658833768494,
+     2298
+    ],
+    [
+     2901,
+     3.723239338555266,
+     2298
+    ],
+    [
+     7096,
+     2.9318107049608355,
+     2298
+    ],
+    [
+     7168,
+     2.8971405570060917,
+     2298
+    ],
+    [
+     14192,
+     2.5188098346388164,
+     2298
+    ],
+    [
+     14227,
+     2.487692341166231,
+     2298
+    ],
+    [
+     28532,
+     2.1463115752828545,
+     2298
+    ],
+    [
+     28532,
+     2.1568002610966057,
+     2298
+    ]
+   ],
+   "fit": {
+    "a": 75.03647017713878,
+    "b": 0.4253667610806158,
+    "asymptote_c": 1.202753175589452,
+    "slope_at_nmax": -0.1882917832278279,
+    "verdict": "data-limited"
+   },
+   "empirical_last_slope": Infinity
+  },
+  "sp3-X": {
+   "points": [
+    [
+     2852,
+     2.194961456859972,
+     5656
+    ],
+    [
+     2901,
+     2.214886315417256,
+     5656
+    ],
+    [
+     7096,
+     1.8377057991513437,
+     5656
+    ],
+    [
+     7168,
+     1.8602365629420083,
+     5656
+    ],
+    [
+     14192,
+     1.646437765205092,
+     5656
+    ],
+    [
+     14227,
+     1.6253233734087698,
+     5656
+    ],
+    [
+     28532,
+     1.4744789603960393,
+     5656
+    ],
+    [
+     28532,
+     1.4827415134370578,
+     5656
+    ]
+   ],
+   "fit": {
+    "a": 21.449111085424036,
+    "b": 0.35013353511354567,
+    "asymptote_c": 0.8860258564870631,
+    "slope_at_nmax": -0.14007139804873245,
+    "verdict": "data-limited"
+   },
+   "empirical_last_slope": Infinity
+  },
+  "aromatic": {
+   "points": [
+    [
+     2852,
+     2.0666011310084826,
+     15915
+    ],
+    [
+     2901,
+     2.066903235940936,
+     15915
+    ],
+    [
+     7096,
+     1.5818649073201383,
+     15915
+    ],
+    [
+     7168,
+     1.5805115300031418,
+     15915
+    ],
+    [
+     14192,
+     1.3670637134778512,
+     15915
+    ],
+    [
+     14227,
+     1.3397516808042729,
+     15915
+    ],
+    [
+     28532,
+     1.2106434809927742,
+     15915
+    ],
+    [
+     28532,
+     1.2316084197298147,
+     15915
+    ]
+   ],
+   "fit": {
+    "a": 202.3138304022994,
+    "b": 0.6557652694905721,
+    "asymptote_c": 0.9762224514697221,
+    "slope_at_nmax": -0.13040202502502715,
+    "verdict": "data-limited"
+   },
+   "empirical_last_slope": Infinity
+  },
+  "C=X": {
+   "points": [
+    [
+     2852,
+     2.503401431980907,
+     2095
+    ],
+    [
+     2901,
+     2.3106725536992845,
+     2095
+    ],
+    [
+     7096,
+     1.8289346062052498,
+     2095
+    ],
+    [
+     7168,
+     1.8326572792362765,
+     2095
+    ],
+    [
+     14192,
+     1.5856329355608596,
+     2095
+    ],
+    [
+     14227,
+     1.5335217183770888,
+     2095
+    ],
+    [
+     28532,
+     1.3977155131264916,
+     2095
+    ],
+    [
+     28532,
+     1.4511861575178995,
+     2095
+    ]
+   ],
+   "fit": {
+    "a": 388.6035061494179,
+    "b": 0.7233700002874379,
+    "asymptote_c": 1.1866767638760614,
+    "slope_at_nmax": -0.11856031566625279,
+    "verdict": "data-limited"
+   },
+   "empirical_last_slope": Infinity
+  },
+  "sp": {
+   "points": [
+    [
+     2852,
+     4.309741052631579,
+     475
+    ],
+    [
+     2901,
+     4.416726315789474,
+     475
+    ],
+    [
+     7096,
+     2.481936842105263,
+     475
+    ],
+    [
+     7168,
+     2.6550126315789475,
+     475
+    ],
+    [
+     14192,
+     2.1499347368421047,
+     475
+    ],
+    [
+     14227,
+     2.134528421052632,
+     475
+    ],
+    [
+     28532,
+     1.7914526315789476,
+     475
+    ],
+    [
+     28532,
+     1.8326884210526317,
+     475
+    ]
+   ],
+   "fit": {
+    "a": 26225.07187973603,
+    "b": 1.152552881944533,
+    "asymptote_c": 1.6523218564698603,
+    "slope_at_nmax": -0.12008595186348595,
+    "verdict": "data-limited"
+   },
+   "empirical_last_slope": Infinity
+  },
+  "all": {
+   "points": [
+    [
+     2852,
+     2.214488212589898,
+     36013
+    ],
+    [
+     2901,
+     2.2007049121150697,
+     36013
+    ],
+    [
+     7096,
+     1.7541736872795934,
+     36013
+    ],
+    [
+     7168,
+     1.7604320106628162,
+     36013
+    ],
+    [
+     14192,
+     1.544973093049732,
+     36013
+    ],
+    [
+     14227,
+     1.524916557909644,
+     36013
+    ],
+    [
+     28532,
+     1.3735829006192208,
+     36013
+    ],
+    [
+     28532,
+     1.3947104656651765,
+     36013
+    ]
+   ],
+   "fit": {
+    "a": 90.03545828992674,
+    "b": 0.5472330372000052,
+    "asymptote_c": 1.0553086622392138,
+    "slope_at_nmax": -0.1298550028330432,
+    "verdict": "data-limited"
+   },
+   "empirical_last_slope": Infinity
+  }
+ },
+ "learning_curve_verdicts": {
+  "sp3": "data-limited",
+  "olefinic": "data-limited",
+  "sp3-X": "data-limited",
+  "aromatic": "data-limited",
+  "C=X": "data-limited",
+  "sp": "data-limited",
+  "all": "data-limited"
+ },
+ "precision_vs_floor": 2.3074760660601505,
+ "precision_vs_raw_floor": 47.964114110509406,
+ "stereo_pairs": {
+  "n_pairs": 50,
+  "n_atoms": 781,
+  "mean_abs_dmeas": 1.5196389244558257,
+  "mae_dpred_vs_dmeas": 1.7034097311139564,
+  "explained": -0.12093057350708358,
+  "n_big": 304,
+  "mean_abs_dmeas_big": 3.4827631578947376,
+  "mae_big": 3.4996184210526318,
+  "explained_big": -0.004839623710755747,
+  "sign_agreement_big": 0.46381578947368424,
+  "corr_big": -0.1479392599887202
+ }
+}

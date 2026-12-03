@@ -1,0 +1,165 @@
+{
+ "_note": "Paths are on ponder (private, never in the repo). Numbers measured elsewhere (Sheldon Jena runs, fast-tier timing on vitus/ponder, pip installs) are entered here with their DECISIONS entry.",
+ "accurate": "mpnn:student/s6x256",
+ "hose": "hose:hose_final_v1",
+ "jk19": "file:jk19",
+ "ailsa": "ailsa:tables_loo",
+ "floor_literature": "~/shiftprediction-private/artefacts/floor/nsdb_replicates.json",
+ "floor_raw": {
+  "unified": 0.0227,
+  "solvent": 0.0286,
+  "n_pairs": 95,
+  "by_region": {
+   "unified": {
+    "sp3": 0.0208,
+    "sp3-X": 0.0213,
+    "aromatic/olefinic": 0.0274,
+    "C=X": 0.0266
+   },
+   "solvent": {
+    "sp3": 0.0221,
+    "sp3-X": 0.0276,
+    "aromatic/olefinic": 0.0418,
+    "C=X": 0.0391
+   }
+  },
+  "source": "Sheldon floor_jena_replicates.py, E-004"
+ },
+ "budget": "~/shiftprediction-private/artefacts/eval/final_s6x256/error_budget.json",
+ "learning_curves": "~/shiftprediction-private/artefacts/eval/learning_curves.json",
+ "stereo_pairs": "~/shiftprediction-private/artefacts/eval/stereo_pairs_oof.json",
+ "gold_compounds": "~/shiftprediction-private/bench/gold/gold_compounds.tsv",
+ "gold_atoms": "~/shiftprediction-private/bench/gold/gold_atoms.tsv",
+ "coconut_ik1": "~/shiftprediction-private/bench/coconut.ik1",
+ "seen_ik1": [
+  "~/shiftprediction-private/bench/seen/nsdb_train_valid.ik1",
+  "~/shiftprediction-private/bench/seen/nmrexp_aux.ik1",
+  "~/shiftprediction-private/bench/seen/distill_corpus.ik1"
+ ],
+ "hcheck_detail": "BMRB: DEPT-135 + DEPT-90 full multiplicity (relative line threshold, overlap rule) + HSQC where pdata/2rr exists; AILSA: DEPT-135/edited HSQC; one contradiction rejects the compound; carbonyl windows (D-011, D-012)",
+ "gold_rules": "raw peak within 0.20 ppm after one global offset, SNR >= 5, >= 5 and >= 60 % of assigned carbons verified, unified scale Xi_TMS for every solvent, compounds seen in any training input removed",
+ "jena_stratum": {
+  "n_compounds": 163,
+  "mae": 1.342,
+  "mae_ci": [
+   1.044,
+   1.677
+  ],
+  "hose_mae": 2.411,
+  "cov90": 0.903,
+  "note": "assignment-free (published lists matched to raw peaks), Sheldon only"
+ },
+ "screen_summary": "~/shiftprediction-private/data/quality/summary.json",
+ "dft_summary": "~/shiftprediction-private/artefacts/dft/summary.json",
+ "n_train_records": 27843,
+ "n_train_atoms": 289861,
+ "train_sources": "nmrshiftdb2 measured assigned 13C (27,843 train / 3,232 valid spectra, 289,861 train carbons); NMRexp <= 2022 unassigned peak lists (249,783, aux loss, E-009)",
+ "distillation_note": "student additionally fitted to the 5-member ensemble's own outputs on unlabelled structures (training molecules, NMRexp <= 2022 molecules, 100,000 COCONUT structures); no external or calculated shift values anywhere",
+ "eval_gold": "~/shiftprediction-private/artefacts/eval/final_s6x256/gold",
+ "eval_4a": "~/shiftprediction-private/artefacts/eval/final_s6x256_off/4a_all",
+ "eval_4b": "~/shiftprediction-private/artefacts/eval/final_s6x256_off/4b_all_v2",
+ "ms_per_structure_accurate": 8.29,
+ "ms_note": "1,000 COCONUT structures with 13-32 C, batched, featurisation + support included, 1 thread, idle ponder Xeon Silver 4114 2.2 GHz (4.47 ms at 4 threads), E-013",
+ "jonas_split_mae": {
+  "plain": 1.227,
+  "aux": 1.149,
+  "note": "8x384 single-model recipe on a Jonas-style split; literature comparison only (L-001)"
+ },
+ "sealed": {
+  "n": 169483,
+  "by_source": {
+   "NMRexp 2024+ (spectra)": 169457,
+   "Jena 2024+ (compounds)": 26
+  },
+  "prediction_sha256": "d57d005233b264edfe6108558b072eca7270cfc29085dbb9faec65eb894af024",
+  "prediction_sha256_jena": "ae8ef6239e3c1881f1f2b51d095ca25954fd7713e5df813e0a6856a6eb0d18c6",
+  "commit": "1f685c6",
+  "prediction_hash_committed_before_scoring": true,
+  "retro_mae": 1.077,
+  "retro_ci": [
+   1.016,
+   1.138
+  ],
+  "sealed_mae": 1.125,
+  "gap": 0.048,
+  "jena": {
+   "retro_mae": 1.342,
+   "retro_ci": [
+    1.044,
+    1.677
+   ],
+   "sealed_mae": 1.352,
+   "sealed_ci": [
+    0.928,
+    1.945
+   ],
+   "gap": 0.01
+  },
+  "within_retro_ci": true,
+  "note": "retro = NMRexp 2023 (unseen year, 3,622 spectra) and Jena gold-B; E-014"
+ },
+ "c7_fast": {
+  "ms_per_structure_13_32C": 0.904,
+  "machine": "vitus i9-9880H 2.3 GHz, one core, otherwise idle (four runs 0.79-0.90 ms); ponder and Sheldon were fully loaded by other projects at the time (2.1 and 1.2-2.0 ms)",
+  "ms_incremental": 0.747,
+  "byte_identical": true,
+  "platforms": "Linux x86_64 (Python 3.12.16, RDKit 2026.09.2, numpy 2.5.4) and macOS x86_64 (Python 3.12.14, RDKit 2025.09.3, numpy 1.26.4), repeated runs; output sha256 6e02558f",
+  "incremental_equals_full": true,
+  "incremental_detail": "raise 443/443, lower 488/488, rewire 500/500; fused-ring regression tests",
+  "top1_fast": 0.9522,
+  "top1_accurate": 0.9556,
+  "top1_gap_points_4b": 0.3,
+  "derived_from_accurate": true,
+  "table": "v2 (smallest ring size in the keys): 1,487,313 entries, 31 MB",
+  "top1_note": "4b all 293 cases"
+ },
+ "c8_uncertainty": {
+  "coverage90_gold": 0.914,
+  "gold_note": "2-fold cross-fitted on the 401-compound gold set, raw-FID labels; shipped factor 0.78 gives 0.911",
+  "coverage90_sealed": {
+   "NMRexp 2024+": 0.883,
+   "Jena 2024+": 0.898
+  },
+  "method": "Student-t sigma of the distilled single student (the 5-member ensemble misses the 10 ms budget, E-012) + Mondrian split-conformal per carbon class x training-support bin, raw-label factor 0.78 (two-population rule, E-010/E-014)",
+  "support_flag": true
+ },
+ "c9_software": {
+  "pytest_exit0": true,
+  "pip_linux": true,
+  "pip_macos": true,
+  "model_card": true,
+  "licence_manifest": true,
+  "decisions": true,
+  "handover_ailsa": true,
+  "handover_faulon": true,
+  "git_clean": true,
+  "pytest_summary": "30 passed on fresh non-editable installs at 49d58f7: Linux x86_64 Python 3.12 (ponder) and macOS x86_64 Python 3.12 (vitus, torch 2.2.2)"
+ },
+ "eval_4b_note": "293 cases merged per case: 176 original + 117 BMRB-Surge; fast tier v2 (ring-size keys, 2026-11-12); AILSA tables only on the 176",
+ "eval_4a_note": "82 revisions merged per case: 45 original + 37 additional literature cases (same protocol, compounds seen in training removed)",
+ "c6_not_achievable": {
+  "comparisons": [
+   "4a top-1 vs file:jk19",
+   "4a log-loss vs file:jk19",
+   "4b top-1 vs file:jk19",
+   "4a+4b top-1 vs file:jk19"
+  ],
+  "approaches": [
+   "E-016 original referees (45 revisions, 176 candidate sets)",
+   "E-017 4b extended by 117 BMRB-Surge cases",
+   "E-018 4a extended by 37 literature revisions",
+   "E-018 larger accurate model (5 x 8x384 ensemble)",
+   "E-019 calibration-selected offset-robust scoring"
+  ],
+  "gap": "top-1 vs JK19: 4a -0.024 [-0.110, 0.055], 4b +0.007 [-0.024, 0.038], pooled 0.000 [-0.029, 0.029]; 4a log-loss -0.014 [-0.109, 0.067]",
+  "decision": "E-020"
+ },
+ "dft_status": {
+  "sent": 83,
+  "completed": 74,
+  "failed": 9,
+  "unfinished": 0,
+  "failed_reasons": "no CREST conformer passed topology/stereo checks; < 50 % of DFT optimisations converged; strained structure could not be embedded; CREST conformer search aborted twice (exit code 2)",
+  "unfinished_note": "all 83 records finished on Draco by 2026-11-17; final summary collected 2026-11-18 16:05 UTC"
+ }
+}

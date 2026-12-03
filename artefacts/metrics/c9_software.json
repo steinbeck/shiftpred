@@ -1,0 +1,12 @@
+{
+ "pytest_exit0": true,
+ "pip_linux": true,
+ "pip_macos": true,
+ "model_card": true,
+ "licence_manifest": true,
+ "decisions": true,
+ "handover_ailsa": true,
+ "handover_faulon": true,
+ "git_clean": true,
+ "pytest_summary": "30 passed on fresh non-editable installs at 49d58f7: Linux x86_64 Python 3.12 (ponder) and macOS x86_64 Python 3.12 (vitus, torch 2.2.2)"
+}

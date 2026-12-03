@@ -1,0 +1,26 @@
+{
+ "n_compounds": 401,
+ "n_np": 343,
+ "n_atoms": 4117,
+ "by_source": {
+  "ailsa": 96,
+  "bmrb": 305
+ },
+ "all_raw_fid": true,
+ "unified_scale": true,
+ "hcount_checked": true,
+ "hcheck_detail": "BMRB: DEPT-135 + DEPT-90 full multiplicity (relative line threshold, overlap rule) + HSQC where pdata/2rr exists; AILSA: DEPT-135/edited HSQC; one contradiction rejects the compound; carbonyl windows (D-011, D-012)",
+ "training_overlap": 0,
+ "gold_rules": "raw peak within 0.20 ppm after one global offset, SNR >= 5, >= 5 and >= 60 % of assigned carbons verified, unified scale Xi_TMS for every solvent, compounds seen in any training input removed",
+ "jena_assignment_free_stratum": {
+  "n_compounds": 163,
+  "mae": 1.342,
+  "mae_ci": [
+   1.044,
+   1.677
+  ],
+  "hose_mae": 2.411,
+  "cov90": 0.903,
+  "note": "assignment-free (published lists matched to raw peaks), Sheldon only"
+ }
+}

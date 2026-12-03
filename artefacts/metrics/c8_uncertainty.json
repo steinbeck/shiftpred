@@ -1,0 +1,10 @@
+{
+ "coverage90_gold": 0.914,
+ "gold_note": "2-fold cross-fitted on the 401-compound gold set, raw-FID labels; shipped factor 0.78 gives 0.911",
+ "coverage90_sealed": {
+  "NMRexp 2024+": 0.883,
+  "Jena 2024+": 0.898
+ },
+ "method": "Student-t sigma of the distilled single student (the 5-member ensemble misses the 10 ms budget, E-012) + Mondrian split-conformal per carbon class x training-support bin, raw-label factor 0.78 (two-population rule, E-010/E-014)",
+ "support_flag": true
+}

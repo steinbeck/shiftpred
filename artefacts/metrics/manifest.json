@@ -1,0 +1,21 @@
+{
+ "files": {
+  "~/shiftprediction-private/artefacts/floor/nsdb_replicates.json": "b160b6f24461384bd5f937af2f5272e65aa8b9e95a5dfdee30afe829da2694c2",
+  "~/shiftprediction-private/artefacts/eval/final_s6x256/error_budget.json": "7e86124121f93913b623b8efd4e35f4da62a3827f2e04849976cea50e990f937",
+  "~/shiftprediction-private/artefacts/eval/learning_curves.json": "42df19f1894781e7d261bece3261f3059a8247e6693775052763c348be3d81f8",
+  "~/shiftprediction-private/artefacts/eval/stereo_pairs_oof.json": "3504f177ff4570a8d18eebbd2f5fb9004b4413de132ff5148f2132ebb844cb9b",
+  "~/shiftprediction-private/bench/gold/gold_compounds.tsv": "98af4a405e6e76539ad7fe7d1e6d538788e2b931b2ff335e8e525f72841899af",
+  "~/shiftprediction-private/bench/gold/gold_atoms.tsv": "9101f45322abd98accac473305087d87d09a634cea8b345a1926ff06d5a46ee0",
+  "~/shiftprediction-private/bench/coconut.ik1": "5432ab0d03af74fad563dc2ebefa877023aeefc031ac94fb0ca3063b68340cf7",
+  "~/shiftprediction-private/bench/seen/nsdb_train_valid.ik1": "0dad1a9d9e291ac840a755f8db1746705e5397697f6c05500bab908a14955ce2",
+  "~/shiftprediction-private/bench/seen/nmrexp_aux.ik1": "974aa1db275f15d30a615347317a4f9a644eebf59760d1f8c2ca1d5b4f3f9874",
+  "~/shiftprediction-private/bench/seen/distill_corpus.ik1": "6f2cc2e1fadaf420b250bd834c0b9eea701a0dfb31bb95de1a1153971da09240",
+  "~/shiftprediction-private/data/quality/summary.json": "603da58549a38b4dbd97041ffa0ce22b3c25a7a429f1572705185893c07ae571",
+  "~/shiftprediction-private/artefacts/dft/summary.json": "c1b4f6ba49b2ba03782985d19b59ec9a6b93cca0948da7a23acd2d06c1a0ab0c",
+  "~/shiftprediction-private/artefacts/eval/final_s6x256_off/4a_all/metrics.json": "dc3e00116c6f90b06a35e38f4ded2e228f6eb5e6684534448a45c9a0c9b3588e",
+  "~/shiftprediction-private/artefacts/eval/final_s6x256_off/4b_all_v2/metrics.json": "5307cad2730f96cee52e1cef06bb4c146784efb7861a9b1c3b17b73399fe59f1",
+  "~/shiftprediction-private/artefacts/eval/final_s6x256_off/4b_all_v2/cases.tsv": "cb3f1db9f7879380c3c21c2484e7bb12355f7f2ca9ec9b3d9f7aa3ab84acd141",
+  "~/shiftprediction-private/artefacts/eval/final_s6x256/gold/metrics.json": "8ff50828884da3d43d7280c8f42702c6627eea25b74022896146b9afcafe5ef8",
+  "~/shiftprediction-private/artefacts/eval/final_s6x256_off/4a_all/cases.tsv": "a200c4acdcb4c836feefeb0712d091bd434a90cc7824ebb411bfd533555ab6a5"
+ }
+}

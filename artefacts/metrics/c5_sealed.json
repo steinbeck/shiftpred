@@ -1,0 +1,33 @@
+{
+ "n": 169483,
+ "by_source": {
+  "NMRexp 2024+ (spectra)": 169457,
+  "Jena 2024+ (compounds)": 26
+ },
+ "prediction_sha256": "d57d005233b264edfe6108558b072eca7270cfc29085dbb9faec65eb894af024",
+ "prediction_sha256_jena": "ae8ef6239e3c1881f1f2b51d095ca25954fd7713e5df813e0a6856a6eb0d18c6",
+ "commit": "1f685c6",
+ "prediction_hash_committed_before_scoring": true,
+ "retro_mae": 1.077,
+ "retro_ci": [
+  1.016,
+  1.138
+ ],
+ "sealed_mae": 1.125,
+ "gap": 0.048,
+ "jena": {
+  "retro_mae": 1.342,
+  "retro_ci": [
+   1.044,
+   1.677
+  ],
+  "sealed_mae": 1.352,
+  "sealed_ci": [
+   0.928,
+   1.945
+  ],
+  "gap": 0.01
+ },
+ "within_retro_ci": true,
+ "note": "retro = NMRexp 2023 (unseen year, 3,622 spectra) and Jena gold-B; E-014"
+}

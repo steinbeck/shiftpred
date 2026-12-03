@@ -1,0 +1,43 @@
+{
+ "kappa": 4.0,
+ "nu": 2.0,
+ "T": 1.0,
+ "eps": 0.0,
+ "norm": "sum",
+ "mode": "guarded",
+ "class_sigma": {
+  "sp3 CH2": 0.9777746999999992,
+  "sp3 CH": 1.7665178999999993,
+  "sp3 C": 1.0496808000000029,
+  "olefinic": 1.6990596000000011,
+  "sp3 CH2-X": 0.8754753000000006,
+  "sp3 CH3": 0.5604227999999976,
+  "aromatic CH": 0.6671700000000147,
+  "aromatic C": 1.1356715999999867,
+  "C=X": 0.9948245999999885,
+  "sp3 CH3-X": 0.47739719999999874,
+  "sp3 CH-X": 1.804324199999998,
+  "sp3 C-X": 1.273553400000013,
+  "sp": 1.0911936000000062,
+  "_all": 0.9281076000000018,
+  "_n": {
+   "sp3 CH2": 4240,
+   "sp3 CH": 1090,
+   "sp3 C": 514,
+   "olefinic": 2272,
+   "sp3 CH2-X": 2098,
+   "sp3 CH3": 3465,
+   "aromatic CH": 8656,
+   "aromatic C": 6883,
+   "C=X": 2045,
+   "sp3 CH3-X": 1104,
+   "sp3 CH-X": 1751,
+   "sp3 C-X": 559,
+   "sp": 471
+  }
+ },
+ "fitted_on": "200 independent calibration problems, fast table v2 (ring size in the keys, SPFT2), 2026-11-12",
+ "applies_to": "fast tier",
+ "offset": false,
+ "offset_note": "candidate-wise offset removal offered to the calibration and not selected for this tier"
+}
